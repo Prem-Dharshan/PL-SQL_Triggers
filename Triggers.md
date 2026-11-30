@@ -321,7 +321,7 @@ END;
 ---
 ## Resources and References
 
-1. [[PL_SQL .pdf]] - Dr. Thilaga M, Associate Professor, PSGCT.
+1. [[PL_SQL .pdf]] - Dr. Thilaga M, Associate Professor.
 2. [[Oracle9i Application Developer’s Guide - Fundamentals.pdf#page=567]] - Copyright © 1995, 2023, Oracle and/or its affiliates.
 
 ---
